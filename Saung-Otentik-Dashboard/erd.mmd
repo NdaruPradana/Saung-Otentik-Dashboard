@@ -1,0 +1,75 @@
+erDiagram
+  branches ||--o{ orders : "branch_id"
+  branches ||--o{ tables : "branch_id"
+  branches ||--o{ inventory : "branch_id"
+  branches ||--o{ areas : "branch_id"
+  tables ||--o{ orders : "table_id"
+  orders ||--|{ order_items : "order_id"
+  menu_cost ||--o{ order_items : "menu_id"
+  orders ||--o| feedback : "order_id"
+  branches {
+    string branch_id PK
+    string branch_name
+    string city
+    float latitude
+    float longitude
+    int n_tables
+  }
+  tables {
+    string table_id PK
+    string branch_id FK
+    int capacity
+    string zone
+  }
+  orders {
+    string order_id PK
+    string branch_id FK
+    string table_id FK
+    datetime order_datetime
+    string service_type
+    int party_size
+    string payment_method
+    string customer_area
+    float prep_time_min
+    float dining_duration_min
+    int total_amount
+  }
+  order_items {
+    string order_id FK
+    string menu_id FK
+    int qty
+    int unit_price
+    int subtotal
+  }
+  menu_cost {
+    string menu_id PK
+    string menu_name
+    string category
+    string station
+    int harga_jual
+    int food_cost
+  }
+  inventory {
+    date log_date
+    string branch_id FK
+    string item_id
+    string item_name
+    string unit
+    float qty_used
+    float qty_waste
+    int unit_cost
+    float stock_end
+    float min_stock
+  }
+  feedback {
+    string order_id FK
+    int rating
+    string review_text
+  }
+  areas {
+    string area_id PK
+    string area_name
+    string branch_id FK
+    float latitude
+    float longitude
+  }

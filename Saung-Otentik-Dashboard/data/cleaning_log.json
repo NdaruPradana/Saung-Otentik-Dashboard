@@ -1,0 +1,63 @@
+{
+ "baris_awal": {
+  "orders": 16301,
+  "order_items": 57178,
+  "inventory": 1540,
+  "feedback": 4435
+ },
+ "sebelum": {
+  "kosong_prep_time": 121,
+  "kosong_customer_area": 305,
+  "kosong_payment_method": 81,
+  "kosong_stock_end": 11,
+  "duplikat_orders": 100,
+  "duplikat_order_items": 150,
+  "duplikat_inventory": 10,
+  "duplikat_feedback": 20,
+  "tipe_total_amount_teks": 302,
+  "tipe_tanggal_non_iso": 180,
+  "outlier_prep_time": 26,
+  "outlier_party_size": 15,
+  "outlier_total_amount": 10,
+  "outlier_stock_negatif": 8,
+  "outlier_rating": 12,
+  "format_service_type": 608,
+  "format_payment_method": 149,
+  "format_customer_area": 197,
+  "format_branch_id": 91
+ },
+ "sesudah": {
+  "kosong_prep_time": 0,
+  "kosong_customer_area": 0,
+  "kosong_payment_method": 0,
+  "kosong_stock_end": 0,
+  "duplikat_orders": 0,
+  "duplikat_order_items": 0,
+  "duplikat_inventory": 0,
+  "duplikat_feedback": 0,
+  "tipe_total_amount_teks": 0,
+  "tipe_tanggal_non_iso": 0,
+  "outlier_prep_time": 0,
+  "outlier_party_size": 0,
+  "outlier_total_amount": 0,
+  "outlier_stock_negatif": 0,
+  "outlier_rating": 0,
+  "format_service_type": 0,
+  "format_payment_method": 0,
+  "format_customer_area": 0,
+  "format_branch_id": 0
+ },
+ "baris_akhir": {
+  "orders": 16201,
+  "order_items": 57028,
+  "inventory": 1530,
+  "feedback": 4403
+ },
+ "integritas": {
+  "items_tanpa_order": 0,
+  "items_tanpa_menu": 0,
+  "feedback_tanpa_order": 0,
+  "orders_tanpa_cabang": 0,
+  "meja_tidak_dikenal": 0
+ }
+}

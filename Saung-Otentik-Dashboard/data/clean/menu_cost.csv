@@ -1,0 +1,22 @@
+menu_id,menu_name,category,station,harga_jual,food_cost
+M01,Nasi Rendang,Makanan Utama,Masak,38000,30800.0
+M02,Ayam Pop,Makanan Utama,Goreng,34000,26000.0
+M03,Gulai Ikan Kakap,Makanan Utama,Masak,42000,37700.0
+M04,Sate Padang,Makanan Utama,Bakar,32000,25200.0
+M05,Nasi Goreng Kampung,Makanan Utama,Masak,28000,20200.0
+M06,Soto Padang,Makanan Utama,Masak,30000,23000.0
+M07,Dendeng Balado,Lauk,Goreng,45000,41400.0
+M08,Ayam Bakar Bumbu Rujak,Makanan Utama,Bakar,36000,29200.0
+M09,Ikan Bakar,Makanan Utama,Bakar,44000,38000.0
+M10,Gado-gado,Makanan Utama,Masak,24000,16800.0
+M11,Tempe Penyet,Lauk,Goreng,18000,11800.0
+M12,Perkedel Jagung,Lauk,Goreng,12000,7600.0
+M13,Es Teh Manis,Minuman,Minuman,8000,4400.0
+M14,Teh Talua,Minuman,Minuman,15000,9000.0
+M15,Es Jeruk,Minuman,Minuman,12000,7200.0
+M16,Jus Alpukat,Minuman,Minuman,18000,12200.0
+M17,Kopi Kawa,Minuman,Minuman,12000,6800.0
+M18,Es Campur,Dessert,Dessert,18000,11800.0
+M19,Pisang Goreng,Dessert,Dessert,15000,9500.0
+M20,Nasi Putih,Pelengkap,Pelengkap,6000,3000.0
+M21,Kerupuk Jangek,Pelengkap,Pelengkap,8000,4800.0

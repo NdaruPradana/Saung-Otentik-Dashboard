@@ -1,0 +1,19 @@
+area_id,area_name,branch_id,latitude,longitude
+A01,Padang Barat,BR01,-0.95,100.355
+A02,Padang Timur,BR01,-0.953,100.372
+A03,Kuranji,BR01,-0.92,100.39
+A04,Nanggalo,BR01,-0.9,100.37
+A05,Koto Tangah,BR01,-0.87,100.35
+A06,Lubuk Begalung,BR01,-0.98,100.39
+A07,Pauh,BR01,-0.93,100.44
+A08,Painan,BR02,-1.35,100.57
+A09,Batang Kapas,BR02,-1.45,100.52
+A10,Sutera,BR02,-1.28,100.57
+A11,Bayang,BR02,-1.2,100.6
+A12,Koto XI Tarusan,BR02,-1.03,100.4
+A13,Guguk Panjang,BR03,-0.305,100.37
+A14,Mandiangin Koto Selayan,BR03,-0.32,100.365
+A15,Aur Birugo Tigo Baleh,BR03,-0.3,100.372
+A16,Baso,BR03,-0.3,100.43
+A17,Banuhampu,BR03,-0.3,100.335
+A18,Ampek Angkek,BR03,-0.32,100.4
